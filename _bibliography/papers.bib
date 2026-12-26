@@ -8,6 +8,7 @@
   author      = {Zhou, Yunlong and Peng, Danyang and Ji, Fanfan and Yuan, Xiao-Tong},
   booktitle   = {Proceedings of the 15th International Conference on Learning Representations (ICLR)},
   year        = {2027},
+  abstract    = {Deterministic radar forecasts often blur intense rain cells at longer lead times. We find that the average magnitude of wavelet detail coefficients within a local region is more stable over time than the corresponding signed average. We use these local magnitudes to represent the strength and location of fine structure at several spatial scales. Our Dynamic Spectral Prior (DySP) model forecasts how these patterns evolve and uses them to guide spatial attention at each lead time. To reconstruct details lost during averaging, the decoder also receives high-resolution features from recent radar observations and the differences between successive observations. On the Shanghai, CIKM, and SEVIR datasets, DySP improves forecasts of heavy rainfall and preserves the local structure of radar echoes.},
   html        = {https://openreview.net/forum?id=umT7r9NgxM},
   pdf         = {https://openreview.net/pdf?id=umT7r9NgxM},
   selected    = {true}
@@ -48,6 +49,7 @@
   author      = {Peng, Danyang and Chen, Yang and Zhou, Yunlong and Yuan, Xiao-Tong},
   booktitle   = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
   year        = {2026},
+  abstract    = {When weather observations are sparse, errors can accumulate in regions where measurements provide little guidance. We introduce LoPhyDA, a diffusion-based data assimilation method that combines two sources of information to estimate the atmospheric state. First, low-rank tensor completion exploits spatial continuity and correlations in weather fields to extend sparse observations into a dense estimate. This estimate guides reconstruction across the entire domain. During denoising, we use gradients of the residuals of the governing equations to steer each update toward a physically consistent solution. In global weather prediction experiments, LoPhyDA reduces error accumulation in poorly observed regions and improves assimilation accuracy over other generative methods.},
   html        = {https://icml.cc/virtual/2026/poster/62001},
   slides      = {https://icml.cc/media/icml-2026/Slides/62001.pdf},
   selected    = {true}
@@ -62,6 +64,7 @@
   volume      = {165},
   pages       = {113402},
   year        = {2026},
+  abstract    = {Generative models can produce detailed rainfall forecasts but may misplace storms or require too many sampling steps for time-sensitive applications. We introduce Conditional Rectified Flow Transformers (CRFT) to address both problems. The model predicts how radar echoes evolve in a compressed representation. Its OmniFormer blocks combine attention across space, across time, and jointly across both dimensions. Among five designs we evaluate, the model that combines all three forms of attention performs best. Rectified flow reduces the number of inference steps by 98.4 percent compared with the baselines, allowing CRFT to generate 20 forecast frames within two seconds. Experiments on three benchmarks show improvements in both forecast accuracy and visual quality.},
   doi         = {10.1016/j.engappai.2025.113402},
   code        = {https://github.com/RuntimeWarning/CRFT},
   selected    = {true}
@@ -76,6 +79,7 @@
   volume      = {17},
   pages       = {7608--7620},
   year        = {2024},
+  abstract    = {High-resolution precipitation forecasts must capture both the motion of radar echoes and changes in their shape. Recurrent models that rely on a short temporal context often miss these changes and produce blurry forecasts. We propose the Spatiotemporal Enhanced Adversarial Network (STEAN). A recurrent unit with halo attention tracks changes across frames, while an adaptive fusion module combines spatial features from each input frame with features from the decoder to recover fine detail. During training, a temporal discriminator evaluates the predicted sequence and discourages blurring. STEAN improves prediction performance over several competing models on Moving MNIST, KNMI, and CIKM.},
   doi         = {10.1109/JSTARS.2024.3381822},
   selected    = {true}
 }
@@ -89,5 +93,6 @@
   volume      = {21},
   pages       = {1--5},
   year        = {2024},
+  abstract    = {Rainy and dry regions in radar images differ in appearance and motion. Modeling them together can make it harder to predict where rain will fall and how intense it will be. We introduce a Dual Regions Center Displacement (DRCD) module that learns separate spatial representations for the two regions and estimates their future locations and changes in intensity. A Global LSTM (GLSTM) complements these estimates by tracking relationships across the full sequence to predict the structure and intensity of each region. In experiments, the combined model matches or outperforms leading precipitation nowcasting methods.},
   doi         = {10.1109/LGRS.2024.3384772}
 }
